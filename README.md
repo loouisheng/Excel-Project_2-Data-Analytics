@@ -25,7 +25,7 @@ The following Excel skills were utilized for analysis:
 
 ### 📂 Dataset
 
-The dataset used for this project contains real-world data science job information from 2023. The dataset is available via Luke Barousse Excel course, which provides a foundation for analyzing data using Excel. 
+The dataset used for this project contains real-world data science job information from 2023. 
 
 It includes detailed information on:
 
